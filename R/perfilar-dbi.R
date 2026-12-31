@@ -30614,7 +30614,7 @@ print.plan_perfilado_dbi <- function(x, ...) {
       )
       texto_convertido <- if (!is.null(convertido)) {
         tryCatch(
-          bit64::as.character.integer64(convertido),
+          as.character(convertido),
           error = function(e) NULL
         )
       } else {
